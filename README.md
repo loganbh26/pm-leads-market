@@ -57,4 +57,3 @@ python significance.py
 
 Python, pandas, NumPy, Matplotlib, Kalshi API, yfinance
 
-*Research project. Results are historical and not investment advice.*
